@@ -12,3 +12,8 @@
 - Reviews
 - Live Chat
 - Search filter
+
+# Bonus
+
+- User Profile
+- Guests
