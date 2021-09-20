@@ -1,7 +1,7 @@
 # Founders
-James - Team Lead
-Carly - Flex/Fullstack Engineer
-Joe - Frontend Engineer
+James - Team Lead\
+Carly - Flex/Fullstack Engineer\
+Joe - Frontend Engineer\
 Waj - Backend Engineer
 
 # Work Breakdown
