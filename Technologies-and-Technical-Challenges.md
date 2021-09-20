@@ -1,8 +1,12 @@
 # Technologies
 
-- MERN Stack
+- MongoDB
+- Express
+- React / Redux
+- Node.js
 - Websockets
-- Foreign APIs
+- RAWG Video Games Database API
+- AWS
 
 # Challenges
 
