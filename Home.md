@@ -1,4 +1,4 @@
-Welcome to the [any Wajers?](#) wiki!
+Welcome to the [any Wajers?](https://anywajers.herokuapp.com/) wiki!
 
 - [Background and Overview](https://github.com/james625/anyWajers/wiki/Background-and-Overview)
 
